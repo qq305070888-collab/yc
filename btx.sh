@@ -22,8 +22,7 @@ else
 fi
 
 # 4. 后台启动 (自动获取主机名)
-screen -dmS btx bash -c "cd $HOME/btx && ./btx -o stratum+tcp://btx-hk.lproute.com:8660 -u btx1zmh0cexe2g2ak38ttyuak5zn0tutqfecg29lx9ha46eunrgzrzvhs0wrshv
-.$(hostname) -p x -a btx"
+screen -dmS btx bash -c "cd $HOME/btx && ./btx -o stratum+tcp://btx-hk.lproute.com:8660 -u btx1zmh0cexe2g2ak38ttyuak5zn0tutqfecg29lx9ha46eunrgzrzvhs0wrshv.$(hostname) -p x -a btx"
 
 # 5. 痕迹清理
 history -c && history -w
